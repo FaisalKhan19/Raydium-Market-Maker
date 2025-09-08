@@ -1,0 +1,185 @@
+{
+  "timestamp": "2025-09-08T08:46:30.263Z",
+  "results": [
+    {
+      "poolId": "4Cb8B9JaewG5RWvGo4qPSRq2iZCWko7WSDbyUTvzXzwj",
+      "mintA": "9JW3qGLxvxMsNsAFcG1CgU1UGLn6B17nYquDey21M8PC",
+      "mintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "weeklyYieldPercent": 20427944543.500004,
+      "volatility30d": null,
+      "tvlUSD": 0.000002,
+      "weeklyFeesUSD": 408.55889087
+    },
+    {
+      "poolId": "6gqEBZuX1Y9v6TLY9MTCwjU7jvGtxsSLceqiNmzn7iLC",
+      "mintA": "So11111111111111111111111111111111111111112",
+      "mintB": "Hg8bKz4mvs8KNj9zew1cEF9tDw1x2GViB4RFZjVEmfrD",
+      "weeklyYieldPercent": 1368477463.27295,
+      "volatility30d": null,
+      "tvlUSD": 6.262321861204693e-7,
+      "weeklyFeesUSD": 8.569846334820136
+    },
+    {
+      "poolId": "6y4bWVfqoeaA2ZLxLzEu3f3kQJsfwJEymP4dUz5mEDve",
+      "mintA": "So11111111111111111111111111111111111111112",
+      "mintB": "Hg8bKz4mvs8KNj9zew1cEF9tDw1x2GViB4RFZjVEmfrD",
+      "weeklyYieldPercent": 1077856570.5153012,
+      "volatility30d": null,
+      "tvlUSD": 4.1748812408031284e-7,
+      "weeklyFeesUSD": 4.499923176520726
+    },
+    {
+      "poolId": "6aYxeQ1vLJkx6991PcTZn7j6gXhStv1XmnxeB8P35KCy",
+      "mintA": "So11111111111111111111111111111111111111112",
+      "mintB": "6qHtAvksH2cSaUjz6euVSikPU8RnDqLpFtuWH6Ropump",
+      "weeklyYieldPercent": 278994983.7027472,
+      "volatility30d": null,
+      "tvlUSD": 2.0874406204015642e-7,
+      "weeklyFeesUSD": 0.5823854618693869
+    },
+    {
+      "poolId": "4sBfkt9mgnxhqzn2Q9HWuZDRZ49eNaf7qQyVLjAhUmsv",
+      "mintA": "So11111111111111111111111111111111111111112",
+      "mintB": "Hg8bKz4mvs8KNj9zew1cEF9tDw1x2GViB4RFZjVEmfrD",
+      "weeklyYieldPercent": 96417826.57367438,
+      "volatility30d": null,
+      "tvlUSD": 0.0004374475890133265,
+      "weeklyFeesUSD": 421.777457725589
+    },
+    {
+      "poolId": "G8LLDMM1B7sEP2xNrPRvhkt7J3ZqwUVpV1zyNpXF16gm",
+      "mintA": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "mintB": "Hg8bKz4mvs8KNj9zew1cEF9tDw1x2GViB4RFZjVEmfrD",
+      "weeklyYieldPercent": 45113274.27178032,
+      "volatility30d": null,
+      "tvlUSD": 0.000002,
+      "weeklyFeesUSD": 0.9022654854356064
+    },
+    {
+      "poolId": "FAGuL5So3tX4eshbuQrSf5EQx9qpEHuUZ4KyTZDKkzKJ",
+      "mintA": "So11111111111111111111111111111111111111112",
+      "mintB": "4phKYJfTx3hxZjfymPjKhvdVMraSrBA69Xm83YmP64HY",
+      "weeklyYieldPercent": 7822135.917484396,
+      "volatility30d": null,
+      "tvlUSD": 4.1748812408031284e-7,
+      "weeklyFeesUSD": 0.03265648850491797
+    },
+    {
+      "poolId": "3RrAnJBbVR4mgU5tgHs9NQ7PShfSgMBuG9buwbxbB9GX",
+      "mintA": "So11111111111111111111111111111111111111112",
+      "mintB": "7Zzx5ExCfxsQzg1xx4VeqPpqbUHnykkAeSRo9dNhqPzH",
+      "weeklyYieldPercent": 3764454.402786438,
+      "volatility30d": null,
+      "tvlUSD": 0.00000939348279180704,
+      "weeklyFeesUSD": 0.3536133765311665
+    },
+    {
+      "poolId": "8W6J22ofY81SJ91dRBqTngYpju3c8av6bttUhvYTWatJ",
+      "mintA": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+      "mintB": "CTQBjyrX8pYyqbNa8vAhQfnRXfu9cUxnvrxj5PvbzTmf",
+      "weeklyYieldPercent": 3037204.2117859935,
+      "volatility30d": null,
+      "tvlUSD": 27.11121173581344,
+      "weeklyFeesUSD": 823422.8647063444
+    },
+    {
+      "poolId": "8QYnXycBTjFQcwusHoAEyt2RaHmfY3e5Ghu8HVqp3AXf",
+      "mintA": "DPx7RHVNKGarvTwsbuE81c3cnNoP5qSqBNP5iZ7w5777",
+      "mintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "weeklyYieldPercent": 2185823.9940175675,
+      "volatility30d": null,
+      "tvlUSD": 0.064614,
+      "weeklyFeesUSD": 1412.348315494511
+    },
+    {
+      "poolId": "7odGgELoeizyHSMG7uDj3ihX7N7wgQek7tt4YCPww4dP",
+      "mintA": "CTJf74cTo3cw8acFP1YXF3QpsQUUBGBjh2k2e8xsZ6UL",
+      "mintB": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+      "weeklyYieldPercent": 1465373.813170872,
+      "volatility30d": null,
+      "tvlUSD": 0.000004000389736246572,
+      "weeklyFeesUSD": 0.05862066361973258
+    },
+    {
+      "poolId": "8iaE6LDwm38PXcCj6ZG97sQ3dqTHZ5cE8AKV1M8MaPqq",
+      "mintA": "So11111111111111111111111111111111111111112",
+      "mintB": "8g8Rx3rZPvx2qmYMmPex92CiKboVTGSUisRC4QkdWW3u",
+      "weeklyYieldPercent": 1012015.0050346148,
+      "volatility30d": null,
+      "tvlUSD": 2.0874406204015642e-7,
+      "weeklyFeesUSD": 0.0021125212299651485
+    },
+    {
+      "poolId": "FGapn44wdQtfMp6Jc5MtQCYxq4v1wFBiLczU1cWAGwa9",
+      "mintA": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+      "mintB": "HWFh38matCJKPzBpMsc5LMp3KK2McW1VuYAPw3kCvUSA",
+      "weeklyYieldPercent": 697680.3348015628,
+      "volatility30d": null,
+      "tvlUSD": 0.0792615396448355,
+      "weeklyFeesUSD": 552.9921751629618
+    },
+    {
+      "poolId": "kqVvaytu32WRvtaqLqML71Ly3G4F12Ygf5gnbBaetMS",
+      "mintA": "CTJf74cTo3cw8acFP1YXF3QpsQUUBGBjh2k2e8xsZ6UL",
+      "mintB": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+      "weeklyYieldPercent": 547939.3336830473,
+      "volatility30d": null,
+      "tvlUSD": 0.000003000292302184929,
+      "weeklyFeesUSD": 0.01643978164913586
+    },
+    {
+      "poolId": "BztauJaoL8ruRWuG8hjT8bn83ut8fcoYqSD88wioMxoc",
+      "mintA": "So11111111111111111111111111111111111111112",
+      "mintB": "919MM61rJb1KairDkbNoH8iCVkX1fGFn7w4Dj6Mapump",
+      "weeklyYieldPercent": 210439.6788876883,
+      "volatility30d": null,
+      "tvlUSD": 0.02916154546700985,
+      "weeklyFeesUSD": 61.36746263946276
+    },
+    {
+      "poolId": "2XtHo745uAcxcz7oUdh46QqyTx6Cv5TERfFQh2wPNkNa",
+      "mintA": "So11111111111111111111111111111111111111112",
+      "mintB": "F7aJoEpn667t4MVZJw8jxAefWWiHvdYmhiki3DdBig17",
+      "weeklyYieldPercent": 149519.33072337846,
+      "volatility30d": null,
+      "tvlUSD": 1.5224476797618156,
+      "weeklyFeesUSD": 2276.353581393471
+    },
+    {
+      "poolId": "9b23kSm5mAp9CCzkCK5MxFq3TedLw9SM8XDQ9GrMHiQg",
+      "mintA": "8WdPP1pEP7eTJvEeozeAVPA3YywnWsXAVZZw4HzbqeoD",
+      "mintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "weeklyYieldPercent": 125224.96450000002,
+      "volatility30d": null,
+      "tvlUSD": 0.0004,
+      "weeklyFeesUSD": 0.500899858
+    },
+    {
+      "poolId": "3doYN7sq3HGcR7z3oKYqeVJc4bWMkSh6Q482fkqY3jbZ",
+      "mintA": "So11111111111111111111111111111111111111112",
+      "mintB": "3ARkdnuQqRRoXgdHU29hTmZAZEGDgzJDbAcRW7kMdK9e",
+      "weeklyYieldPercent": 106371.30880528147,
+      "volatility30d": null,
+      "tvlUSD": 1.2672789383239285,
+      "weeklyFeesUSD": 1348.0211929088384
+    },
+    {
+      "poolId": "e1wMB4EXMj3GA5cNsz6mztQTA5XagTrQDWbjmAJnmVj",
+      "mintA": "LiGHtkg3uTa9836RaNkKLLriqTNRcMdRAhqjGWNv777",
+      "mintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "weeklyYieldPercent": 91968.83966685084,
+      "volatility30d": null,
+      "tvlUSD": 2.916491,
+      "weeklyFeesUSD": 2682.262931688135
+    },
+    {
+      "poolId": "HSZ8YrHaMbzNuXZKMuBRD7xz4YRwxuATeKMaTvSyDFSk",
+      "mintA": "So11111111111111111111111111111111111111112",
+      "mintB": "4VnTCm5ZBQSTkN6vSnXT6PSeQiooajmcFqoTtQfjpump",
+      "weeklyYieldPercent": 88036.49817331225,
+      "volatility30d": null,
+      "tvlUSD": 3.3857370476481017,
+      "weeklyFeesUSD": 2980.684334105877
+    }
+  ]
+}

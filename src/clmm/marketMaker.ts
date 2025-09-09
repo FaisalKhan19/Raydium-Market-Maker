@@ -54,13 +54,12 @@ async function checkPosition() {
         `priceLower: ${priceLower.toString()}\n`,
         `priceUpper: ${priceUpper.toString()}`
       )
-      const currentPositionMid = priceLower.add(priceUpper).div(2)
-      const [closeLow, closeUp] = [
-        currentPrice.mul((100 - closeDeviation) / 100),
-        currentPrice.mul((100 + closeDeviation) / 100),
-      ]
+      // Determine if current price is outside the position bounds with a closeDeviation buffer
+      const deviation = new Decimal(closeDeviation).div(100)
+      const closeLowerBound = priceLower.mul(new Decimal(1).sub(deviation))
+      const closeUpperBound = priceUpper.mul(new Decimal(1).add(deviation))
 
-      if (currentPositionMid < closeLow || currentPositionMid > closeUp) {
+      if (currentPrice.lt(closeLowerBound) || currentPrice.gt(closeUpperBound)) {
         const key = position.nftMint.toBase58()
         const firstSeen = outOfRangeSince[key]
         if (!firstSeen) {
@@ -78,7 +77,7 @@ async function checkPosition() {
         }
 
         console.log('\n⛔ close position triggered after grace period!')
-        console.log(`closeLower:${closeLow}\ncurrentPosition:${currentPositionMid}\ncloseUpper: ${closeUp}`)
+        console.log(`closeLowerBound:${closeLowerBound}\ncurrentPrice:${currentPrice}\ncloseUpperBound: ${closeUpperBound}`)
 
         /* close position here */
         const { execute: executeClose } = await raydium!.clmm.decreaseLiquidity({
